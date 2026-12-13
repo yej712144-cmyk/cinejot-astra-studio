@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CineJot · 影像动效工作台</title>
+<style>
+:root{--ink:#142d34;--soft:#51696c;--bg:#f6f5f0;--line:#d4d9d5;--blue:#12615f;--red:#ae442a}
+*{box-sizing:border-box}body{color:var(--ink);background:var(--bg);max-width:1410px;margin:auto;padding:0 clamp(18px,4.3vw,64px) 24px;font:15px/1.55 "Avenir Next","PingFang SC","Microsoft YaHei",sans-serif}
+.top,header,.bar,.settings,.pairs,.actions,footer,summary{display:flex;align-items:center;gap:12px}
+.top,header,.settings,footer{justify-content:space-between}
+header{height:78px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font:600 26px Georgia,serif;letter-spacing:-1px}.brand svg{width:38px}.brand small{font:600 12px "Avenir Next",sans-serif;letter-spacing:1px;border-left:1px solid #b5c0b9;padding-left:12px}
+button,input,select{color:inherit;font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:6px;background:#fffdfa}
+button{font-weight:600;min-height:40px;padding:8px 15px;font-size:14px}button:hover{background:#e5ede8}button:disabled{opacity:.48;cursor:not-allowed}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #168981;outline-offset:3px}
+.top{padding:23px 0 17px}h1{font:600 clamp(23px,2vw,31px)/1.3 "Songti SC","Noto Serif CJK SC",serif;margin:0}
+.eyebrow{font:600 11px/1.8 "Avenir Next",sans-serif;letter-spacing:.17em;color:var(--soft)}.counter{font:14px Menlo,monospace;color:var(--soft)}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(258px,23vw,312px);gap:clamp(22px,3vw,46px)}
+.preview{min-width:0}.screen{width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;background:#e0e3dd;border-radius:7px;overflow:hidden;background-image:radial-gradient(#bfc7c1 1px,transparent 1px);background-size:12px 12px}
+canvas{display:block}#stage{max-width:100%;max-height:100%;width:auto;height:auto}
+.bar{margin:13px 0 18px;font-size:13px;gap:11px}
+#play{width:70px;flex-shrink:0;padding:6px}#play,#save{background:var(--ink);color:white;border-color:var(--ink)}#play:hover,#save:hover{background:var(--blue)}
+#seek{flex:1;width:45%;accent-color:var(--blue);min-width:30px;margin:0}
+output{font:12px Menlo,Consolas,monospace;white-space:nowrap}.flat{border:none;background:none;padding:5px 8px;font-size:13px;color:var(--blue)}
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+nav button{display:block;background:transparent;border:0;padding:0;border-radius:3px;text-align:left;font-size:13px;min-width:0}
+nav canvas{width:100%;border-radius:5px;margin-bottom:8px}
+nav button[aria-pressed=true] canvas{outline:2px solid var(--blue);outline-offset:3px}
+nav span{font:12px Menlo,monospace;color:var(--soft);margin-right:6px}
+nav button[aria-pressed=true]{color:var(--blue)}
+aside{min-width:0}.settings{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}.settings strong{font-size:18px}
+label,.caption{display:block;color:var(--soft);font-weight:500;font-size:13px;margin-bottom:14px}
+aside input,select{display:block;font-size:15px;width:100%;min-width:0;margin-top:5px;padding:7px 10px;height:39px;font-weight:500;color:var(--ink)}
+input[type=text],input[type=number]{cursor:text}input[type=color]{width:58px;padding:3px}
+.pairs>*{flex:1;min-width:0}.color{display:flex;align-items:center;gap:9px;font:13px Menlo,monospace}
+.color button{min-height:23px;width:23px;padding:0;border:1px solid #0002;background:var(--c);border-radius:50%}
+.actions button{font-size:13px}.outputs{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:6px}.outputs button{padding:8px 4px}#save{grid-column:span 2}
+#state{font-size:13px;min-height:18px;color:var(--red);margin:7px 0}
+#hint{margin:8px 0 0;color:var(--soft);font-size:14px}
+small{color:var(--soft)}details{margin-top:12px;font-size:13px;color:var(--soft)}summary{cursor:pointer;color:var(--blue);font-weight:600}details p{margin:6px 0}code{overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);margin-top:27px;padding-top:14px;color:var(--soft);font-size:12px}
+@media(max-width:960px){nav{gap:9px}nav span{display:none}.bar{gap:6px}}
+@media(max-width:800px){main{grid-template-columns:1fr;gap:20px}header{height:65px}.brand{font-size:23px}.brand small{display:none}.actions button{min-height:38px;padding:6px 10px}.top{padding:16px 0 12px}.settings{margin-bottom:10px}nav{gap:8px;overflow-x:auto;grid-template-columns:repeat(5,minmax(90px,1fr));padding:4px 4px 8px}nav button{font-size:12px}.bar{margin-bottom:10px}.screen.portrait{aspect-ratio:1.35}#hint{font-size:13px}footer{flex-wrap:wrap}.color{gap:14px}}
+@media(max-width:400px){.brand svg{width:28px}.brand{gap:6px;font-size:19px}#play{width:56px}output{font-size:11px}#loop{font-size:12px;padding:4px}#hint{margin:2px 0}.actions{gap:4px}}
+@media(max-width:600px){nav{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding-inline:3px}nav button{font-size:0;text-align:center}nav button::after{content:attr(data-short);font-size:12px}nav canvas{margin-bottom:4px}.bar{margin-bottom:6px}}
+header{height:auto;padding:16px 0;flex-wrap:wrap}.actions{flex-wrap:wrap}.frame{position:relative;display:grid;place-items:center;width:100%;height:100%;min-width:0;min-height:0}
+#stage{width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+.screen{position:relative}.frame.guides:after{content:"";position:absolute;inset:7%;border:1px dashed #fff9;box-shadow:0 0 0 1px #001a2440;pointer-events:none}
+.guide,.shelf label{margin:0;display:flex;align-items:center;gap:6px}.cues{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:8px}
+.shelf{grid-column:1/-1}.shelf select{display:inline;margin:0;width:auto;height:36px;padding:4px 12px}
+nav{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:22px;padding:5px;overflow:visible}nav button[hidden]{display:none}
+#zoom{padding:0;accent-color:var(--blue)}#state{color:#14605e}#state.error{color:var(--red)}
+#hint{margin-top:10px;font-size:13px}.bar{margin-bottom:8px}aside label{margin-bottom:9px}
+.color button{width:26px;min-height:26px}button.flat{min-height:36px}
+.preview{display:flex;flex-direction:column}
+@media(max-width:1024px){nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:800px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}.shelf{grid-row:2}.shelf nav{max-height:224px;overflow:auto;padding:6px}.actions{gap:5px}.color button{width:29px;height:29px}.cues{gap:0}#marks button{padding-inline:5px}}
+@media(max-width:600px){nav button{font-size:12px}nav button::after{content:none}header{gap:4px;padding:10px 0}header .actions{justify-content:space-between;width:100%}.shelf nav{row-gap:10px}nav canvas{margin-bottom:2px}.cues button{font-size:12px}.top{padding:12px 0}.brand small{display:block}}
+@media(max-width:360px){.color{gap:7px}.shelf nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 40 36" aria-hidden="true"><circle cx="20" cy="14" r="13" fill="#f4825f"/><path d="M1 21 Q10 16 20 21 T39 21 M1 26 Q10 21 20 26 T39 26 M1 31 Q10 26 20 31 T39 31" stroke="#153f46" fill="none" stroke-width="2.6"/></svg>CineJot <small>影像志 PRO</small></div>
+<div class="actions"><input type="file" id="file" hidden accept="application/json,.json"><button id="undo" class="flat" title="撤销 (Ctrl/⌘ Z)">撤销</button><button id="redo" class="flat" title="重做">重做</button><button id="load">导入参数</button><button id="reset" class="flat">重置当前</button></div>
+</header>
+<div class="top"><div><div class="eyebrow">MOTION LIBRARY &nbsp; / &nbsp; 1.4 RC</div><h1>动效工作台</h1></div><div class="counter" id="count"></div></div>
+<main>
+<section class="preview">
+<div class="screen"><div class="frame"><canvas id="stage" width="1280" height="720" aria-label="当前动效预览"></canvas></div></div>
+<div class="bar"><button id="play">播放</button><input aria-label="播放进度" type="range" id="seek" min="0" max="1000" value="0"><output id="time"></output><button class="flat" id="loop" aria-pressed="false">循环关</button></div>
+<div class="actions cues"><label class="guide"><input type="checkbox" id="safe"> 安全区</label><div id="marks"><button class="flat" data-at="0">首帧</button><button class="flat" data-at=".25">入场</button><button class="flat" data-at=".65">主画面</button><button class="flat" data-at="1">尾帧</button></div></div>
+<p id="hint"></p>
+</section>
+<aside>
+<div class="settings"><strong id="name"></strong><span class="eyebrow" id="id"></span></div>
+<label>主标题<input id="title" type="text" maxlength="48"></label>
+<label>副标题<input id="subtitle" type="text" maxlength="60" placeholder="可选"></label>
+<div class="pairs"><label>风格<select id="theme"></select></label>
+<label>字号比例<input id="zoom" type="range" min="75" max="125" value="100" step="5"></label></div>
+<label>画幅<select id="aspect"><option value="16:9">16:9　横屏</option><option value="9:16">9:16　竖屏</option><option value="1:1">1:1　方形</option><option value="4:5">4:5　竖幅</option><option value="2.4:1">2.4:1　电影宽幅</option></select></label>
+<div class="caption">强调色<div class="color"><input id="accent" aria-label="自定义强调色" type="color" value="#ff8964"><span id="hex"></span></div></div>
+<div class="pairs"><label>时长（秒）<input id="duration" type="number" value="3" min=".5" max="30" step=".1"></label>
+<label>延迟（秒）<input id="delay" type="number" value="0" min="0" max="10" step=".1"></label></div>
+<label id="valueRow">目标值（0–100）<input id="value" type="number" value="86" min="0" max="100" step="1"></label>
+<div class="outputs"><button id="save">保存参数 JSON</button><button id="still">保存当前帧</button><button id="video">录制预览</button></div>
+<a id="recordSave" hidden style="margin-top:10px;color:var(--blue);font-weight:600">保存录制文件</a><div role="status" aria-live="polite" id="state"></div>
+<details><summary>导出与复用说明　＋</summary>
+<p>预览录制使用本机浏览器，录制时请留在当前页面。结束后点击“保存录制文件”。文件无音轨，格式由浏览器决定。需要准确帧数时，保存参数后交给技能使用 render_library.py 导出 MP4。</p>
+<p>每个组件单独保留设置。关闭页面前请保存参数，下次导入 JSON 即可继续。空格键播放或暂停。</p></details>
+</aside>
+<section class="shelf"><div class="settings"><strong>组件库 <small>24</small></strong><label>筛选 <select id="filter" aria-label="筛选组件"><option value="all">全部风格</option></select></label></div>
+<nav aria-label="切换动效"></nav></section>
+</main>
+<footer><span>影像志 PRO　/　CineJot Astra Studio</span><span id="dimensions"></span></footer>
+<noscript>请启用浏览器的 JavaScript 以运行本地预览。</noscript>
+<script src="kinetic.js"></script>
+<script src="studio.js"></script>
+</body></html>

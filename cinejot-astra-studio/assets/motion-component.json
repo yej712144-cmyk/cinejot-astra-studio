@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "components": [
+    {
+      "id": "example-title-reveal",
+      "name": "标题入场（模板示例，非已实现组件）",
+      "category": "typography",
+      "version": "0.1.0",
+      "status": "example-only",
+      "entry": null,
+      "preview": null,
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {"type": "string", "default": "CineJot"},
+        "color": {"type": "string", "default": "#FFFFFF"},
+        "duration": {"type": "number", "default": 0.8, "minimum": 0.1},
+        "delay": {"type": "number", "default": 0, "minimum": 0}
+      },
+      "dependencies": [],
+      "source": "original-template",
+      "license": "unknown"
+    }
+  ]
+}

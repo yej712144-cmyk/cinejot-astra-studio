@@ -1,0 +1,306 @@
+{
+  "file": "final.mp4",
+  "partial": false,
+  "video": {
+    "shots": [
+      {
+        "id": "S01",
+        "start_s": 0.0,
+        "next_cut_s": 0.5,
+        "last_frame_s": 0.458333,
+        "representative_s": 0.208333,
+        "median_change": 1.9747942686080933,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.505,
+          0.505
+        ],
+        "mean_luma": 18.3,
+        "palette": [
+          "#03030b",
+          "#302936",
+          "#2d3648",
+          "#4d2934",
+          "#0e1525"
+        ]
+      },
+      {
+        "id": "S02",
+        "start_s": 0.5,
+        "next_cut_s": 1.5,
+        "last_frame_s": 1.458333,
+        "representative_s": 0.958333,
+        "median_change": 2.0163323879241943,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.51,
+          0.521
+        ],
+        "mean_luma": 19.5,
+        "palette": [
+          "#03030b",
+          "#333747",
+          "#332c39",
+          "#0f1525",
+          "#4c2b36"
+        ]
+      },
+      {
+        "id": "S03",
+        "start_s": 1.5,
+        "next_cut_s": 2.5,
+        "last_frame_s": 2.458333,
+        "representative_s": 1.958333,
+        "median_change": 2.4182097911834717,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.507,
+          0.524
+        ],
+        "mean_luma": 17.8,
+        "palette": [
+          "#03030b",
+          "#312937",
+          "#2f3649",
+          "#111525",
+          "#2b4558"
+        ]
+      },
+      {
+        "id": "S04",
+        "start_s": 2.5,
+        "next_cut_s": 3.5,
+        "last_frame_s": 3.458333,
+        "representative_s": 2.958333,
+        "median_change": 2.2564942836761475,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.501,
+          0.523
+        ],
+        "mean_luma": 16.9,
+        "palette": [
+          "#03040b",
+          "#312a37",
+          "#2f3648",
+          "#121625",
+          "#492c38"
+        ]
+      },
+      {
+        "id": "S05",
+        "start_s": 3.5,
+        "next_cut_s": 5.5,
+        "last_frame_s": 5.458333,
+        "representative_s": 4.458333,
+        "median_change": 2.7696759700775146,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.496,
+          0.505
+        ],
+        "mean_luma": 18.5,
+        "palette": [
+          "#030209",
+          "#4e1231",
+          "#312836",
+          "#333447",
+          "#4e2e4c"
+        ]
+      },
+      {
+        "id": "S06",
+        "start_s": 5.5,
+        "next_cut_s": 6.5,
+        "last_frame_s": 6.458333,
+        "representative_s": 5.958333,
+        "median_change": 2.2784206867218018,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.485,
+          0.498
+        ],
+        "mean_luma": 16.8,
+        "palette": [
+          "#02030a",
+          "#2e152f",
+          "#2d2634",
+          "#141928",
+          "#142634"
+        ]
+      },
+      {
+        "id": "S07",
+        "start_s": 6.5,
+        "next_cut_s": 10.5,
+        "last_frame_s": 10.458333,
+        "representative_s": 8.458333,
+        "median_change": 2.970743417739868,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.496,
+          0.508
+        ],
+        "mean_luma": 19.1,
+        "palette": [
+          "#03030a",
+          "#2d152b",
+          "#131825",
+          "#303449",
+          "#2d2737"
+        ]
+      },
+      {
+        "id": "S08",
+        "start_s": 10.5,
+        "next_cut_s": null,
+        "last_frame_s": 11.958333,
+        "representative_s": 11.208333,
+        "median_change": 2.0729808807373047,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.503,
+          0.514
+        ],
+        "mean_luma": 16.6,
+        "palette": [
+          "#03030a",
+          "#2e142a",
+          "#161928",
+          "#2b0a18",
+          "#2e2635"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "kind": "cut",
+        "index": 12,
+        "time_s": 0.5,
+        "mean_abs_change": 14.629
+      },
+      {
+        "kind": "cut",
+        "index": 36,
+        "time_s": 1.5,
+        "mean_abs_change": 14.518
+      },
+      {
+        "kind": "cut",
+        "index": 60,
+        "time_s": 2.5,
+        "mean_abs_change": 15.477
+      },
+      {
+        "kind": "cut",
+        "index": 84,
+        "time_s": 3.5,
+        "mean_abs_change": 12.64
+      },
+      {
+        "kind": "cut",
+        "index": 132,
+        "time_s": 5.5,
+        "mean_abs_change": 13.07
+      },
+      {
+        "kind": "cut",
+        "index": 156,
+        "time_s": 6.5,
+        "mean_abs_change": 14.087
+      },
+      {
+        "kind": "cut",
+        "index": 252,
+        "time_s": 10.5,
+        "mean_abs_change": 12.63
+      }
+    ],
+    "frames": 288,
+    "partial": false,
+    "note": "96x54 sampled colors and edge energy. Not subject, lens or camera-motion classifications. Last frame is inclusive."
+  },
+  "audio": {
+    "analyzed_s": 12.010666666666667,
+    "onsets_ms": [
+      0,
+      500,
+      1000,
+      1500,
+      2000,
+      2500,
+      3000,
+      3500,
+      4000,
+      4500,
+      4660,
+      5000,
+      5160,
+      5500,
+      5660,
+      6000,
+      6160,
+      6500,
+      6660,
+      7000,
+      7500,
+      8000,
+      8260,
+      8500,
+      8740,
+      9000,
+      9260,
+      9500,
+      9760,
+      10000,
+      10120,
+      10240,
+      10500,
+      10620,
+      10760,
+      11000,
+      11500
+    ],
+    "bpm_candidate": 120.0,
+    "windows": [
+      {
+        "start_s": 0.0,
+        "rms": 0.11458,
+        "main_band": "low"
+      },
+      {
+        "start_s": 2.0,
+        "rms": 0.08706,
+        "main_band": "low"
+      },
+      {
+        "start_s": 4.0,
+        "rms": 0.13061,
+        "main_band": "low"
+      },
+      {
+        "start_s": 6.0,
+        "rms": 0.09546,
+        "main_band": "low"
+      },
+      {
+        "start_s": 8.0,
+        "rms": 0.14929,
+        "main_band": "low"
+      },
+      {
+        "start_s": 10.0,
+        "rms": 0.0926,
+        "main_band": "low"
+      },
+      {
+        "start_s": 12.0,
+        "rms": 0.0,
+        "main_band": "quiet"
+      }
+    ],
+    "integrated_lufs": "-16.06",
+    "true_peak_dbtp": "-2.87",
+    "note": "20 ms windows. Check transients, octave ambiguity and phrasing by ear. Null loudness means measurement unavailable."
+  }
+}

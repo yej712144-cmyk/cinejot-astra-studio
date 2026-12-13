@@ -1,0 +1,1614 @@
+{
+  "schema_version": 2,
+  "themes": {
+    "folio": [
+      "影像杂志",
+      "#f2ecdf",
+      "#172920",
+      "#c44925",
+      "版式与留白"
+    ],
+    "atelier": [
+      "高端产品",
+      "#102126",
+      "#f4ead5",
+      "#e3b97d",
+      "微距与材质"
+    ],
+    "grid": [
+      "极简科技",
+      "#edf2f6",
+      "#122438",
+      "#255ce5",
+      "界面与反馈"
+    ],
+    "atlas": [
+      "知识图解",
+      "#092938",
+      "#f5efd3",
+      "#79ddcd",
+      "数据与注释"
+    ],
+    "cinema": [
+      "电影叙事",
+      "#141722",
+      "#f5ead0",
+      "#f99772",
+      "空间与节奏"
+    ],
+    "voice": [
+      "中文口播",
+      "#182425",
+      "#fbfaf2",
+      "#f2cc5a",
+      "气口与重点"
+    ]
+  },
+  "components": [
+    {
+      "id": "type",
+      "name": "标题入场",
+      "category": "tide",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#type",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "潮汐"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "T I D A L    S T U D I E S"
+        },
+        "theme": {
+          "type": "string",
+          "default": "tide",
+          "enum": [
+            "tide",
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#ff8964"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "count",
+      "name": "数字与数据",
+      "category": "tide",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#count",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "潮位指数"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "示意数据"
+        },
+        "theme": {
+          "type": "string",
+          "default": "tide",
+          "enum": [
+            "tide",
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#ff8964"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "interface",
+      "name": "界面与光标",
+      "category": "tide",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#interface",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "观测记录"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": ""
+        },
+        "theme": {
+          "type": "string",
+          "default": "tide",
+          "enum": [
+            "tide",
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#ff8964"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "mask",
+      "name": "图形遮罩",
+      "category": "tide",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#mask",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "昼与夜"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": ""
+        },
+        "theme": {
+          "type": "string",
+          "default": "tide",
+          "enum": [
+            "tide",
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#ff8964"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "depth",
+      "name": "空间推进",
+      "category": "tide",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#depth",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "深蓝"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "BELOW THE SURFACE"
+        },
+        "theme": {
+          "type": "string",
+          "default": "tide",
+          "enum": [
+            "tide",
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#ff8964"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "folio",
+      "name": "杂志封面",
+      "category": "folio",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#folio",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "城市的切面"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "IMAGE JOURNAL   /   08"
+        },
+        "theme": {
+          "type": "string",
+          "default": "folio",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#c44925"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "rule",
+      "name": "章节划线",
+      "category": "folio",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#rule",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "海岸来信"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "CHAPTER    02"
+        },
+        "theme": {
+          "type": "string",
+          "default": "folio",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#c44925"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "credit",
+      "name": "人物署名",
+      "category": "folio",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#credit",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "林岚"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "摄影指导"
+        },
+        "theme": {
+          "type": "string",
+          "default": "folio",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#c44925"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "product",
+      "name": "产品光环",
+      "category": "atelier",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#product",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "序时"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "O R I E L    /    01"
+        },
+        "theme": {
+          "type": "string",
+          "default": "atelier",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#e3b97d"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "spec",
+      "name": "材质标注",
+      "category": "atelier",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#spec",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "拉丝金属"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "表壳细节"
+        },
+        "theme": {
+          "type": "string",
+          "default": "atelier",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#e3b97d"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "signature",
+      "name": "品牌收尾",
+      "category": "atelier",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#signature",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "澄光"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "C R A F T E D    I N    L I G H T"
+        },
+        "theme": {
+          "type": "string",
+          "default": "atelier",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#e3b97d"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "window",
+      "name": "窗口展开",
+      "category": "grid",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#window",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "工作空间"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "项目已就绪"
+        },
+        "theme": {
+          "type": "string",
+          "default": "grid",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#255ce5"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "pointer",
+      "name": "点击反馈",
+      "category": "grid",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#pointer",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "预览剪辑"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "选择一个镜头"
+        },
+        "theme": {
+          "type": "string",
+          "default": "grid",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#255ce5"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "sweep",
+      "name": "百叶转场",
+      "category": "grid",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#sweep",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "另一个角度"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "VIEW   02"
+        },
+        "theme": {
+          "type": "string",
+          "default": "grid",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#255ce5"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "columns",
+      "name": "柱形比较",
+      "category": "atlas",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#columns",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "播放次数"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "示意数据"
+        },
+        "theme": {
+          "type": "string",
+          "default": "atlas",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#79ddcd"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "curve",
+      "name": "趋势曲线",
+      "category": "atlas",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#curve",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "观测趋势"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "示意数据"
+        },
+        "theme": {
+          "type": "string",
+          "default": "atlas",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#79ddcd"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "donut",
+      "name": "比例环图",
+      "category": "atlas",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#donut",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "完成进度"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "示意数据"
+        },
+        "theme": {
+          "type": "string",
+          "default": "atlas",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#79ddcd"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "locator",
+      "name": "空间定位",
+      "category": "atlas",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#locator",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "观测点"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "示意位置"
+        },
+        "theme": {
+          "type": "string",
+          "default": "atlas",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#79ddcd"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "iris",
+      "name": "光圈转场",
+      "category": "cinema",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#iris",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "余晖"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "D U S K"
+        },
+        "theme": {
+          "type": "string",
+          "default": "cinema",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#f99772"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "horizon",
+      "name": "远山视差",
+      "category": "cinema",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#horizon",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "山的另一面"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "BEYOND   THE   RIDGE"
+        },
+        "theme": {
+          "type": "string",
+          "default": "cinema",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#f99772"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "credits",
+      "name": "片尾滚动",
+      "category": "cinema",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#credits",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "感谢观看"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "影像志  PRO"
+        },
+        "theme": {
+          "type": "string",
+          "default": "cinema",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#f99772"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "caption",
+      "name": "口播字幕",
+      "category": "voice",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#caption",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "一秒钟是怎么来的"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "第一章"
+        },
+        "theme": {
+          "type": "string",
+          "default": "voice",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#f2cc5a"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "keyword",
+      "name": "重点高亮",
+      "category": "voice",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#keyword",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "从声音开始"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "创作笔记"
+        },
+        "theme": {
+          "type": "string",
+          "default": "voice",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#f2cc5a"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    },
+    {
+      "id": "steps",
+      "name": "步骤提示",
+      "category": "voice",
+      "version": "1.4.0-rc.1",
+      "status": "implemented",
+      "entry": "kinetic.js",
+      "preview": "index.html#steps",
+      "time_unit": "seconds",
+      "parameters": {
+        "text": {
+          "type": "string",
+          "default": "调整画面节奏"
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "剪辑示范"
+        },
+        "theme": {
+          "type": "string",
+          "default": "voice",
+          "enum": [
+            "folio",
+            "atelier",
+            "grid",
+            "atlas",
+            "cinema",
+            "voice"
+          ]
+        },
+        "accent": {
+          "type": "string",
+          "default": "#f2cc5a"
+        },
+        "duration": {
+          "type": "number",
+          "default": 3,
+          "minimum": 0.5,
+          "maximum": 30
+        },
+        "delay": {
+          "type": "number",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 10
+        },
+        "fontScale": {
+          "type": "number",
+          "default": 1,
+          "minimum": 0.75,
+          "maximum": 1.25
+        },
+        "value": {
+          "type": "integer",
+          "default": 86,
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "dependencies": [
+        "Canvas 2D"
+      ],
+      "source": "CineJot original demo",
+      "license": "unspecified"
+    }
+  ]
+}

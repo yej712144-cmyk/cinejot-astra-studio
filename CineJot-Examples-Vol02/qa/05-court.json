@@ -1,0 +1,127 @@
+{
+  "file": "final.mp4",
+  "partial": false,
+  "video": {
+    "shots": [
+      {
+        "id": "S01",
+        "start_s": 0.0,
+        "next_cut_s": null,
+        "last_frame_s": 9.966667,
+        "representative_s": 4.966667,
+        "median_change": 0.032407406717538834,
+        "activity_hint": "near-static",
+        "edge_center_xy": [
+          0.539,
+          0.384
+        ],
+        "mean_luma": 112.3,
+        "palette": [
+          "#d2683e",
+          "#a5432a",
+          "#d06f49",
+          "#162c28",
+          "#2c322b"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "kind": "hold",
+        "index": 0,
+        "time_s": 0.0,
+        "last_index": 125,
+        "last_time_s": 4.166667
+      },
+      {
+        "kind": "hold",
+        "index": 136,
+        "time_s": 4.533333,
+        "last_index": 216,
+        "last_time_s": 7.2
+      },
+      {
+        "kind": "hold",
+        "index": 228,
+        "time_s": 7.6,
+        "last_index": 299,
+        "last_time_s": 9.966667
+      }
+    ],
+    "frames": 300,
+    "partial": false,
+    "note": "96x54 sampled colors and edge energy. Not subject, lens or camera-motion classifications. Last frame is inclusive."
+  },
+  "audio": {
+    "analyzed_s": 10.005333333333333,
+    "onsets_ms": [
+      0,
+      240,
+      740,
+      860,
+      1000,
+      1240,
+      1740,
+      2000,
+      2240,
+      2740,
+      2860,
+      4000,
+      4240,
+      4740,
+      5000,
+      5240,
+      5740,
+      6000,
+      6240,
+      6740,
+      7000,
+      7240,
+      7380,
+      7500,
+      7740,
+      8000,
+      8240,
+      8740,
+      9000,
+      9240,
+      9740
+    ],
+    "bpm_candidate": 60.0,
+    "windows": [
+      {
+        "start_s": 0.0,
+        "rms": 0.08126,
+        "main_band": "low"
+      },
+      {
+        "start_s": 2.0,
+        "rms": 0.04564,
+        "main_band": "low"
+      },
+      {
+        "start_s": 4.0,
+        "rms": 0.07981,
+        "main_band": "low"
+      },
+      {
+        "start_s": 6.0,
+        "rms": 0.09909,
+        "main_band": "low"
+      },
+      {
+        "start_s": 8.0,
+        "rms": 0.06668,
+        "main_band": "low"
+      },
+      {
+        "start_s": 10.0,
+        "rms": 0.0,
+        "main_band": "quiet"
+      }
+    ],
+    "integrated_lufs": "-17.66",
+    "true_peak_dbtp": "-2.81",
+    "note": "20 ms windows. Check transients, octave ambiguity and phrasing by ear. Null loudness means measurement unavailable."
+  }
+}

@@ -1,0 +1,6 @@
+﻿change_id,version,source_file,source_in,source_out,timeline_in,timeline_out,action,spoken_text,insert_asset,feedback,locked_items,verification,status
+S01,v01,picture.mp4,00:00:00.000,00:00:00.867,00:00:00.000,00:00:00.867,retain,,picture.mp4,显示模拟球场与击球点,,check export,planned
+S02,v01,picture.mp4,00:00:00.867,00:00:02.867,00:00:00.867,00:00:02.867,retain,,picture.mp4,球飞越网，触地,,check export,planned
+S03,v01,picture.mp4,00:00:02.867,00:00:04.267,00:00:02.867,00:00:04.267,retain,,picture.mp4,停留在落点,,check export,planned
+S04,v01,picture.mp4,00:00:04.267,00:00:07.100,00:00:04.267,00:00:07.100,retain,,picture.mp4,放大并放慢最后一段飞行,,check export,planned
+S05,v01,picture.mp4,00:00:07.100,00:00:10.000,00:00:07.100,00:00:10.000,retain,,picture.mp4,显示球心至边线的模拟距离,,check export,planned

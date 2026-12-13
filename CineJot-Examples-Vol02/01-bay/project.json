@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "海湾七号站",
+  "version": "v01",
+  "style": "cinema",
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "assets": {
+    "visual": "picture.mp4",
+    "sound": "score.wav"
+  },
+  "music": "sound",
+  "music_gain": 0.83,
+  "shots": [
+    {
+      "id": "S01",
+      "video": "visual",
+      "frames": 84,
+      "in": 0.0,
+      "note": "沿海面接近站台，到站铃的双音引出列车"
+    },
+    {
+      "id": "S02",
+      "video": "visual",
+      "frames": 78,
+      "in": 3.5,
+      "note": "跟车横移，站房向后掠过"
+    },
+    {
+      "id": "S03",
+      "video": "visual",
+      "frames": 78,
+      "in": 6.75,
+      "note": "向上拉开，找回海岸线"
+    }
+  ]
+}

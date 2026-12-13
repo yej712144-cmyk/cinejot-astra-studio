@@ -1,0 +1,4 @@
+﻿change_id,version,source_file,source_in,source_out,timeline_in,timeline_out,action,spoken_text,insert_asset,feedback,locked_items,verification,status
+S01,v01,picture.mp4,00:00:00.000,00:00:04.000,00:00:00.000,00:00:04.000,retain,,picture.mp4,低频推动粒子环,,check export,planned
+S02,v01,picture.mp4,00:00:04.000,00:00:08.000,00:00:04.000,00:00:08.000,retain,,picture.mp4,中频展开流线,,check export,planned
+S03,v01,picture.mp4,00:00:08.000,00:00:12.000,00:00:08.000,00:00:12.000,retain,,picture.mp4,高频点亮外缘,,check export,planned

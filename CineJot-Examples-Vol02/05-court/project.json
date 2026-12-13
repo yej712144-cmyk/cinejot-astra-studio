@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "边线以内",
+  "version": "v01",
+  "style": "grid",
+  "fps": 30,
+  "size": [
+    1280,
+    720
+  ],
+  "assets": {
+    "visual": "picture.mp4",
+    "sound": "score.wav"
+  },
+  "music": "sound",
+  "music_gain": 0.83,
+  "shots": [
+    {
+      "id": "S01",
+      "video": "visual",
+      "frames": 26,
+      "in": 0.0,
+      "note": "显示模拟球场与击球点"
+    },
+    {
+      "id": "S02",
+      "video": "visual",
+      "frames": 60,
+      "in": 0.8666666666666667,
+      "note": "球飞越网，触地"
+    },
+    {
+      "id": "S03",
+      "video": "visual",
+      "frames": 42,
+      "in": 2.8666666666666667,
+      "note": "停留在落点"
+    },
+    {
+      "id": "S04",
+      "video": "visual",
+      "frames": 85,
+      "in": 4.266666666666667,
+      "note": "放大并放慢最后一段飞行"
+    },
+    {
+      "id": "S05",
+      "video": "visual",
+      "frames": 87,
+      "in": 7.1,
+      "note": "显示球心至边线的模拟距离"
+    }
+  ]
+}

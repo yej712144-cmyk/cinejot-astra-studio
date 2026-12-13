@@ -1,0 +1,2 @@
+6c7d2ecf58c7bdcf9ac00257cfe12458701d73f7e5018ba56d7be735faf700d7  CineJot-Astra-Studio-v1.4.0-rc.1.zip
+731391f6b12fb80db28ae4554ca47734392384c32a9164313d4e19915eca5843  CineJot-Motion-Studio-v1.4.0-rc.1.html

@@ -1,0 +1,4 @@
+﻿change_id,version,source_file,source_in,source_out,timeline_in,timeline_out,action,spoken_text,insert_asset,feedback,locked_items,verification,status
+S01,v01,picture.mp4,00:00:00.000,00:00:03.500,00:00:00.000,00:00:03.500,retain,,picture.mp4,沿海面接近站台，到站铃的双音引出列车,,check export,planned
+S02,v01,picture.mp4,00:00:03.500,00:00:06.750,00:00:03.500,00:00:06.750,retain,,picture.mp4,跟车横移，站房向后掠过,,check export,planned
+S03,v01,picture.mp4,00:00:06.750,00:00:10.000,00:00:06.750,00:00:10.000,retain,,picture.mp4,向上拉开，找回海岸线,,check export,planned

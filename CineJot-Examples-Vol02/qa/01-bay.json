@@ -1,0 +1,156 @@
+{
+  "file": "final.mp4",
+  "partial": false,
+  "video": {
+    "shots": [
+      {
+        "id": "S01",
+        "start_s": 0.0,
+        "next_cut_s": 3.5,
+        "last_frame_s": 3.458333,
+        "representative_s": 1.708333,
+        "median_change": 1.9297196865081787,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.506,
+          0.575
+        ],
+        "mean_luma": 142.6,
+        "palette": [
+          "#6aaeb3",
+          "#53a7ac",
+          "#71918d",
+          "#cfb195",
+          "#2e9498"
+        ]
+      },
+      {
+        "id": "S02",
+        "start_s": 3.5,
+        "next_cut_s": 6.75,
+        "last_frame_s": 6.708333,
+        "representative_s": 5.083333,
+        "median_change": 8.855838775634766,
+        "activity_hint": "high",
+        "edge_center_xy": [
+          0.509,
+          0.552
+        ],
+        "mean_luma": 124.1,
+        "palette": [
+          "#76b0b4",
+          "#65a39b",
+          "#72908c",
+          "#589693",
+          "#8aafb0"
+        ]
+      },
+      {
+        "id": "S03",
+        "start_s": 6.75,
+        "next_cut_s": null,
+        "last_frame_s": 9.958333,
+        "representative_s": 8.333333,
+        "median_change": 2.163323163986206,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.482,
+          0.539
+        ],
+        "mean_luma": 148.5,
+        "palette": [
+          "#5aacb4",
+          "#65afb4",
+          "#b9d0c7",
+          "#3194a3",
+          "#2e8f95"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "kind": "cut",
+        "index": 84,
+        "time_s": 3.5,
+        "mean_abs_change": 46.046
+      },
+      {
+        "kind": "cut",
+        "index": 162,
+        "time_s": 6.75,
+        "mean_abs_change": 45.745
+      }
+    ],
+    "frames": 240,
+    "partial": false,
+    "note": "96x54 sampled colors and edge energy. Not subject, lens or camera-motion classifications. Last frame is inclusive."
+  },
+  "audio": {
+    "analyzed_s": 10.005333333333333,
+    "onsets_ms": [
+      0,
+      280,
+      700,
+      1140,
+      1560,
+      2000,
+      2500,
+      3600,
+      3960,
+      4160,
+      4520,
+      4720,
+      5000,
+      5280,
+      5640,
+      5840,
+      6080,
+      6200,
+      6360,
+      6760,
+      7000,
+      7140,
+      7320,
+      7600,
+      7920,
+      8040,
+      8520
+    ],
+    "bpm_candidate": 107.1,
+    "windows": [
+      {
+        "start_s": 0.0,
+        "rms": 0.09225,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 2.0,
+        "rms": 0.15724,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 4.0,
+        "rms": 0.12536,
+        "main_band": "low"
+      },
+      {
+        "start_s": 6.0,
+        "rms": 0.13059,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 8.0,
+        "rms": 0.1202,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 10.0,
+        "rms": 0.0,
+        "main_band": "quiet"
+      }
+    ],
+    "integrated_lufs": "-14.54",
+    "true_peak_dbtp": "-2.78",
+    "note": "20 ms windows. Check transients, octave ambiguity and phrasing by ear. Null loudness means measurement unavailable."
+  }
+}

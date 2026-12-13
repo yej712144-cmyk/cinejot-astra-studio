@@ -1,0 +1,146 @@
+{
+  "file": "final.mp4",
+  "partial": false,
+  "video": {
+    "shots": [
+      {
+        "id": "S01",
+        "start_s": 0.0,
+        "next_cut_s": null,
+        "last_frame_s": 8.966667,
+        "representative_s": 4.466667,
+        "median_change": 0.22202932834625244,
+        "activity_hint": "near-static",
+        "edge_center_xy": [
+          0.474,
+          0.466
+        ],
+        "mean_luma": 207.9,
+        "palette": [
+          "#f9f6ec",
+          "#e9deb5",
+          "#ede7ce",
+          "#f96336",
+          "#f17449"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "kind": "hold",
+        "index": 0,
+        "time_s": 0.0,
+        "last_index": 45,
+        "last_time_s": 1.5
+      },
+      {
+        "kind": "white_flash",
+        "index": 59,
+        "time_s": 1.966667
+      },
+      {
+        "kind": "hold",
+        "index": 67,
+        "time_s": 2.233333,
+        "last_index": 118,
+        "last_time_s": 3.933333
+      },
+      {
+        "kind": "hold",
+        "index": 123,
+        "time_s": 4.1,
+        "last_index": 169,
+        "last_time_s": 5.633333
+      },
+      {
+        "kind": "white_flash",
+        "index": 174,
+        "time_s": 5.8
+      },
+      {
+        "kind": "white_flash",
+        "index": 203,
+        "time_s": 6.766667
+      },
+      {
+        "kind": "white_flash",
+        "index": 207,
+        "time_s": 6.9
+      },
+      {
+        "kind": "white_flash",
+        "index": 212,
+        "time_s": 7.066667
+      },
+      {
+        "kind": "hold",
+        "index": 220,
+        "time_s": 7.333333,
+        "last_index": 269,
+        "last_time_s": 8.966667
+      }
+    ],
+    "frames": 270,
+    "partial": false,
+    "note": "96x54 sampled colors and edge energy. Not subject, lens or camera-motion classifications. Last frame is inclusive."
+  },
+  "audio": {
+    "analyzed_s": 9.002666666666666,
+    "onsets_ms": [
+      0,
+      140,
+      760,
+      1240,
+      1520,
+      1740,
+      1860,
+      2020,
+      2560,
+      3180,
+      3660,
+      3920,
+      4620,
+      4800,
+      5100,
+      5580,
+      5880,
+      6180,
+      6560,
+      7440,
+      7580,
+      8060,
+      8360
+    ],
+    "bpm_candidate": null,
+    "windows": [
+      {
+        "start_s": 0.0,
+        "rms": 0.14463,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 2.0,
+        "rms": 0.14852,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 4.0,
+        "rms": 0.14578,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 6.0,
+        "rms": 0.15765,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 8.0,
+        "rms": 0.08287,
+        "main_band": "mid"
+      }
+    ],
+    "integrated_lufs": "-13.85",
+    "true_peak_dbtp": "-2.85",
+    "note": "20 ms windows. Check transients, octave ambiguity and phrasing by ear. Null loudness means measurement unavailable."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "name": "相位花园",
+  "version": "v01",
+  "style": "tide",
+  "fps": 24,
+  "size": [
+    960,
+    960
+  ],
+  "assets": {
+    "visual": "picture.mp4",
+    "sound": "score.wav"
+  },
+  "music": "sound",
+  "music_gain": 0.714,
+  "shots": [
+    {
+      "id": "S01",
+      "video": "visual",
+      "frames": 96,
+      "in": 0.0,
+      "note": "低频推动粒子环"
+    },
+    {
+      "id": "S02",
+      "video": "visual",
+      "frames": 96,
+      "in": 4.0,
+      "note": "中频展开流线"
+    },
+    {
+      "id": "S03",
+      "video": "visual",
+      "frames": 96,
+      "in": 8.0,
+      "note": "高频点亮外缘"
+    }
+  ]
+}

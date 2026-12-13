@@ -1,0 +1,405 @@
+{
+  "file": "30s.mp4",
+  "partial": false,
+  "video": {
+    "shots": [
+      {
+        "id": "S01",
+        "start_s": 0.0,
+        "next_cut_s": 1.766667,
+        "last_frame_s": 1.733333,
+        "representative_s": 0.866667,
+        "median_change": 2.067547559738159,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.488,
+          0.579
+        ],
+        "mean_luma": 128.0,
+        "palette": [
+          "#6aadb1",
+          "#2e6c71",
+          "#2b4f52",
+          "#6f8f8d",
+          "#50716f"
+        ]
+      },
+      {
+        "id": "S02",
+        "start_s": 1.766667,
+        "next_cut_s": 5.0,
+        "last_frame_s": 4.966667,
+        "representative_s": 3.366667,
+        "median_change": 8.691068649291992,
+        "activity_hint": "high",
+        "edge_center_xy": [
+          0.505,
+          0.548
+        ],
+        "mean_luma": 123.8,
+        "palette": [
+          "#76b0b4",
+          "#728f8c",
+          "#65a49b",
+          "#589694",
+          "#8aafb0"
+        ]
+      },
+      {
+        "id": "S03",
+        "start_s": 5.0,
+        "next_cut_s": 11.5,
+        "last_frame_s": 11.466667,
+        "representative_s": 8.233333,
+        "median_change": 0.6698495149612427,
+        "activity_hint": "near-static",
+        "edge_center_xy": [
+          0.447,
+          0.589
+        ],
+        "mean_luma": 67.7,
+        "palette": [
+          "#162752",
+          "#283869",
+          "#0e172c",
+          "#354478",
+          "#48548d"
+        ]
+      },
+      {
+        "id": "S04",
+        "start_s": 11.5,
+        "next_cut_s": 18.0,
+        "last_frame_s": 17.966667,
+        "representative_s": 14.733333,
+        "median_change": 0.06462191045284271,
+        "activity_hint": "near-static",
+        "edge_center_xy": [
+          0.611,
+          0.472
+        ],
+        "mean_luma": 217.6,
+        "palette": [
+          "#e8e4d2",
+          "#f8f6ec",
+          "#e8dcb5",
+          "#c9c9b3",
+          "#d3d6c8"
+        ]
+      },
+      {
+        "id": "S05",
+        "start_s": 18.0,
+        "next_cut_s": 23.0,
+        "last_frame_s": 22.966667,
+        "representative_s": 20.466667,
+        "median_change": 1.2215149402618408,
+        "activity_hint": "low",
+        "edge_center_xy": [
+          0.421,
+          0.464
+        ],
+        "mean_luma": 13.5,
+        "palette": [
+          "#030309",
+          "#2b132a",
+          "#191928",
+          "#2c0f18",
+          "#292833"
+        ]
+      },
+      {
+        "id": "S06",
+        "start_s": 23.0,
+        "next_cut_s": null,
+        "last_frame_s": 29.966667,
+        "representative_s": 26.466667,
+        "median_change": 0.07053755223751068,
+        "activity_hint": "near-static",
+        "edge_center_xy": [
+          0.546,
+          0.388
+        ],
+        "mean_luma": 112.2,
+        "palette": [
+          "#d1673d",
+          "#a5432a",
+          "#cc704a",
+          "#162c28",
+          "#2c322b"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "kind": "cut",
+        "index": 53,
+        "time_s": 1.766667,
+        "mean_abs_change": 46.035
+      },
+      {
+        "kind": "cut",
+        "index": 150,
+        "time_s": 5.0,
+        "mean_abs_change": 70.514
+      },
+      {
+        "kind": "hold",
+        "index": 243,
+        "time_s": 8.1,
+        "last_index": 250,
+        "last_time_s": 8.333333
+      },
+      {
+        "kind": "hold",
+        "index": 254,
+        "time_s": 8.466667,
+        "last_index": 262,
+        "last_time_s": 8.733333
+      },
+      {
+        "kind": "hold",
+        "index": 345,
+        "time_s": 11.5,
+        "last_index": 360,
+        "last_time_s": 12.0
+      },
+      {
+        "kind": "cut",
+        "index": 345,
+        "time_s": 11.5,
+        "mean_abs_change": 141.073
+      },
+      {
+        "kind": "hold",
+        "index": 381,
+        "time_s": 12.7,
+        "last_index": 484,
+        "last_time_s": 16.133333
+      },
+      {
+        "kind": "hold",
+        "index": 532,
+        "time_s": 17.733333,
+        "last_index": 539,
+        "last_time_s": 17.966667
+      },
+      {
+        "kind": "cut",
+        "index": 540,
+        "time_s": 18.0,
+        "mean_abs_change": 198.37
+      },
+      {
+        "kind": "hold",
+        "index": 690,
+        "time_s": 23.0,
+        "last_index": 724,
+        "last_time_s": 24.133333
+      },
+      {
+        "kind": "cut",
+        "index": 690,
+        "time_s": 23.0,
+        "mean_abs_change": 96.936
+      },
+      {
+        "kind": "hold",
+        "index": 734,
+        "time_s": 24.466667,
+        "last_index": 761,
+        "last_time_s": 25.366667
+      },
+      {
+        "kind": "hold",
+        "index": 772,
+        "time_s": 25.733333,
+        "last_index": 852,
+        "last_time_s": 28.4
+      },
+      {
+        "kind": "hold",
+        "index": 864,
+        "time_s": 28.8,
+        "last_index": 899,
+        "last_time_s": 29.966667
+      }
+    ],
+    "frames": 900,
+    "partial": false,
+    "note": "96x54 sampled colors and edge energy. Not subject, lens or camera-motion classifications. Last frame is inclusive."
+  },
+  "audio": {
+    "analyzed_s": 30.016,
+    "onsets_ms": [
+      0,
+      260,
+      760,
+      1580,
+      2200,
+      2420,
+      2700,
+      2980,
+      3260,
+      3540,
+      3820,
+      4100,
+      4380,
+      4660,
+      5020,
+      5660,
+      5800,
+      6100,
+      6280,
+      6900,
+      7300,
+      7540,
+      8100,
+      8260,
+      8500,
+      9300,
+      9420,
+      9700,
+      10100,
+      10360,
+      10900,
+      11520,
+      11740,
+      12020,
+      12240,
+      12360,
+      13680,
+      14160,
+      14360,
+      15120,
+      15300,
+      15600,
+      16080,
+      16380,
+      16680,
+      18020,
+      18240,
+      18740,
+      19240,
+      19740,
+      19900,
+      20240,
+      20740,
+      21240,
+      21500,
+      21740,
+      22000,
+      22240,
+      22500,
+      22740,
+      23020,
+      23200,
+      23440,
+      23940,
+      24060,
+      25200,
+      25440,
+      25940,
+      26200,
+      26440,
+      26940,
+      27200,
+      27440,
+      27940,
+      28200,
+      28440,
+      28580,
+      28700,
+      28940,
+      29200,
+      29440,
+      29940
+    ],
+    "bpm_candidate": 60.0,
+    "windows": [
+      {
+        "start_s": 0.0,
+        "rms": 0.13762,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 2.0,
+        "rms": 0.11197,
+        "main_band": "low"
+      },
+      {
+        "start_s": 4.0,
+        "rms": 0.09168,
+        "main_band": "low"
+      },
+      {
+        "start_s": 6.0,
+        "rms": 0.10846,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 8.0,
+        "rms": 0.10791,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 10.0,
+        "rms": 0.09735,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 12.0,
+        "rms": 0.11667,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 14.0,
+        "rms": 0.11479,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 16.0,
+        "rms": 0.12129,
+        "main_band": "mid"
+      },
+      {
+        "start_s": 18.0,
+        "rms": 0.11844,
+        "main_band": "low"
+      },
+      {
+        "start_s": 20.0,
+        "rms": 0.10532,
+        "main_band": "low"
+      },
+      {
+        "start_s": 22.0,
+        "rms": 0.11254,
+        "main_band": "low"
+      },
+      {
+        "start_s": 24.0,
+        "rms": 0.05901,
+        "main_band": "low"
+      },
+      {
+        "start_s": 26.0,
+        "rms": 0.08999,
+        "main_band": "low"
+      },
+      {
+        "start_s": 28.0,
+        "rms": 0.1137,
+        "main_band": "low"
+      },
+      {
+        "start_s": 30.0,
+        "rms": 0.0001,
+        "main_band": "quiet"
+      }
+    ],
+    "integrated_lufs": "-15.90",
+    "true_peak_dbtp": "-1.59",
+    "note": "20 ms windows. Check transients, octave ambiguity and phrasing by ear. Null loudness means measurement unavailable."
+  }
+}

@@ -1,0 +1,6 @@
+﻿change_id,version,source_file,source_in,source_out,timeline_in,timeline_out,action,spoken_text,insert_asset,feedback,locked_items,verification,status
+S01,v01,picture.mp4,00:00:00.000,00:00:01.833,00:00:00.000,00:00:01.833,retain,,picture.mp4,屋顶的小猫发现流星,,check export,planned
+S02,v01,picture.mp4,00:00:01.833,00:00:03.667,00:00:01.833,00:00:03.667,retain,,picture.mp4,沿弧线落到掌心,,check export,planned
+S03,v01,picture.mp4,00:00:03.667,00:00:06.917,00:00:03.667,00:00:06.917,retain,,picture.mp4,特写，眼睛跟着星星移动,,check export,planned
+S04,v01,picture.mp4,00:00:06.917,00:00:08.875,00:00:06.917,00:00:08.875,retain,,picture.mp4,蓄力再送它回到天空,,check export,planned
+S05,v01,picture.mp4,00:00:08.875,00:00:12.000,00:00:08.875,00:00:12.000,retain,,picture.mp4,光在村庄里亮起来,,check export,planned

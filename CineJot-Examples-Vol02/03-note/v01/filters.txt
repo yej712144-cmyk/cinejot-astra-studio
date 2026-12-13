@@ -1,0 +1,8 @@
+[0:0]fps=30,trim=end_frame=46,setpts=N/(30*TB),scale=trunc(iw*sar/2)*2:ih,setsar=1,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,format=yuv420p[v0];
+[1:0]fps=30,trim=end_frame=72,setpts=N/(30*TB),scale=trunc(iw*sar/2)*2:ih,setsar=1,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,format=yuv420p[v1];
+[2:0]fps=30,trim=end_frame=51,setpts=N/(30*TB),scale=trunc(iw*sar/2)*2:ih,setsar=1,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,format=yuv420p[v2];
+[3:0]fps=30,trim=end_frame=24,setpts=N/(30*TB),scale=trunc(iw*sar/2)*2:ih,setsar=1,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,format=yuv420p[v3];
+[4:0]fps=30,trim=end_frame=77,setpts=N/(30*TB),scale=trunc(iw*sar/2)*2:ih,setsar=1,scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,format=yuv420p[v4];
+[v0][v1][v2][v3][v4]concat=n=5:v=1:a=0[pic];
+[5:a:0]aresample=48000,atrim=end_sample=432000,volume=0.83,afade=t=out:st=8.64:d=0.36[music];
+[music]amix=inputs=1:duration=longest:normalize=0,alimiter=limit=0.86:latency=1,atrim=end_sample=432000[sound]

@@ -1,0 +1,84 @@
+{
+  "file": "final.mp4",
+  "status": "ok",
+  "perception": "metadata-only",
+  "decode_check": {
+    "status": "passed",
+    "returncode": 0,
+    "stderr": "",
+    "output_time_seconds": 12.0,
+    "duration_delta_ms": 0.0
+  },
+  "note": "Technical checks only. Content, timing and quality require separate review.",
+  "bytes": 34435861,
+  "format": {
+    "filename": "final.mp4",
+    "nb_streams": 2,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "12.000000",
+    "size": "34435861",
+    "bit_rate": "22957240",
+    "probe_score": 100
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "profile": "High",
+      "codec_type": "video",
+      "width": 960,
+      "height": 960,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "time_base": "1/12288",
+      "start_time": "0.000000",
+      "duration": "12.000000",
+      "bit_rate": "22747981",
+      "nb_frames": "288",
+      "disposition": {
+        "default": 1,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "still_image": 0
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "profile": "LC",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_time": "0.000000",
+      "duration": "12.000000",
+      "bit_rate": "203071",
+      "nb_frames": "564",
+      "disposition": {
+        "default": 1,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "still_image": 0
+      }
+    }
+  ],
+  "stream_indices": {
+    "video": [
+      0
+    ],
+    "audio": [
+      1
+    ],
+    "artwork": []
+  }
+}

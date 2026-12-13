@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五种拍法 · CineJot 试映室</title>
+<style>
+:root{--fg:#102e34;--muted:#50686b;--bg:#f8f6f0;--line:#c7d1cc;--mark:#b34021;--aqua:#006760;--serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",SimSun,Georgia,serif;--mono:"SFMono-Regular",Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{color-scheme:light}body{max-width:1376px;padding:0 clamp(17px,4.7vw,68px);margin:0 auto;color:var(--fg);background:var(--bg);font:16px/1.7 "PingFang SC","Microsoft Yahei","Noto Sans CJK SC",sans-serif}button,a{color:inherit;font:inherit;cursor:pointer}button{border:0;background:none;padding:0}a{color:var(--aqua);text-underline-offset:5px;text-decoration-thickness:1px}a:hover,button:hover{color:var(--mark)}:focus-visible{outline:3px solid #d86335;outline-offset:4px}button[hidden],[hidden]{display:none!important}
+header,footer,.line,.heading,.action,.under,.assets,.item,.mast,.seq{display:flex;align-items:center}header,footer,.line,.heading,.under{justify-content:space-between;gap:16px}
+header{border-bottom:1px solid var(--line);padding:19px 0}header .mast{gap:11px}header strong{font:bold 32px/1 Georgia,serif;letter-spacing:-1.7px}header small,.mono,.num,.time{font:12px/1.5 var(--mono);letter-spacing:.06em}header small{border-left:1px solid var(--line);padding-left:14px;margin-left:5px}header a{font-size:14px}.toplinks{display:flex;align-items:center;gap:24px}
+.heading{margin:29px 0 23px;align-items:baseline;flex-wrap:wrap;gap:10px}h1,h2,h3,p{margin:0}h1{font:700 clamp(37px,4.25vw,62px)/1.26 var(--serif);letter-spacing:-.04em}h1 em{color:var(--mark);font:italic .5em Georgia,serif;letter-spacing:-.03em;padding-left:15px}h2{font:700 clamp(26px,2.6vw,37px)/1.3 var(--serif)}.heading>p,.time,.desc,footer{color:var(--muted)}.heading p{font-size:14px}main{display:grid;grid-template-columns:minmax(0,1fr) clamp(298px,27.5vw,388px);column-gap:clamp(24px,3.1vw,48px);align-items:start}
+.stage{position:relative;background:#0b191c;aspect-ratio:16/9;overflow:hidden;isolation:isolate}.stage[data-shape="tall"]{background:#dbdfd5}.stage[data-shape="square"]{background:#04050b}video{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.start{position:absolute;inset:0;display:grid;place-items:center;width:100%;height:100%}.start .disc{width:clamp(64px,6vw,91px);aspect-ratio:1;background:rgba(5,29,32,.84);border-radius:50%;border:1px solid #fff9;display:grid;place-items:center;transition:transform .18s,background .18s}.start:hover .disc{background:var(--mark);transform:scale(1.05)}.start:focus-visible{outline-offset:-6px}.start:after{content:"";position:absolute;inset:66% 0 0;z-index:-1;background:linear-gradient(transparent,#061d215e)}.start .mono{position:absolute;bottom:4%;left:3%;color:#fff;background:#102e34;padding:6px 12px}.start svg{margin-left:6%}
+.under{padding:19px 0 7px;flex-wrap:wrap;gap:12px}.action{gap:14px}.action a{font-size:14px}.desc{font-size:16px;max-width:46em}.seq{gap:8px;flex-wrap:wrap;margin-top:17px}
+.seq button{padding:5px 10px;font-size:13px;border:1px solid var(--line);display:flex;gap:9px;align-items:center}.seq button:hover,.seq button[aria-current=true]{border-color:var(--aqua);background:#e2ede6;color:#034e48}.seq .num{font-size:11px;color:var(--aqua);letter-spacing:0}
+aside{grid-column:2;grid-row:1/3}.line{border-top:2px solid var(--fg);padding:10px 0 12px}.line h3{font-size:16px}.line button{display:flex;align-items:center;gap:6px;color:var(--aqua);font-size:14px}.line button[aria-pressed=true]{font-weight:700;color:var(--mark)}.line button:before{content:"";background:currentColor;width:7px;height:7px;border-radius:100%}
+.item{border-top:1px solid var(--line);width:100%;gap:12px;text-align:left;padding:15px 0;position:relative}.item:last-child{border-bottom:1px solid var(--line)}.item:hover img{filter:brightness(1.09)}.item .num{color:var(--muted);letter-spacing:0}.item img{width:30%;aspect-ratio:1.49;object-fit:cover;display:block}.item .info{display:flex;flex-direction:column;align-items:flex-start;gap:4px;flex:1}.item b{font-size:clamp(16px,1.38vw,21px);line-height:1.45}.item small{font-size:13px;color:var(--muted)}.item[aria-pressed=true] .num,.item[aria-pressed=true] b{color:var(--mark)}.item[aria-pressed=true]:before{content:"";width:4px;position:absolute;top:15px;bottom:15px;left:-10px;background:var(--mark)}
+.sideNote{font-size:13px;color:var(--muted);margin-top:19px}.studio{grid-column:1/-1;display:grid;grid-template-columns:1fr 2fr;gap:30px;border-top:2px solid var(--fg);margin:35px 0 44px;padding:26px 0 0}.studio h3{font:700 25px var(--serif);margin-bottom:10px}.tag{color:var(--mark);font-size:12px;margin-bottom:10px}.studio .action{flex-wrap:wrap}.copy{font-size:14px;display:inline-flex;align-items:center;gap:10px;background:var(--fg);color:var(--bg);padding:8px 16px}.copy:hover{background:var(--aqua);color:white}#notice,#err{color:var(--mark);font-size:14px}.assets{flex-wrap:wrap;gap:12px 24px;font-size:14px;margin-top:15px}.hint{margin-top:15px;font-size:14px;color:var(--muted)}#prompt{line-height:1.9;font-size:17px;white-space:pre-wrap;user-select:text}footer{padding:17px 0 30px;border-top:1px solid var(--line);font-size:13px;flex-wrap:wrap}
+@media(max-width:1000px){body{padding:0 3.6vw}main{column-gap:23px;grid-template-columns:minmax(0,1fr) 281px}.item{gap:9px;padding:12px 0}.item img{width:27%}.item b{font-size:16px}.item .time{font-size:11px}.item small{font-size:12px}.item .info{gap:2px}.heading>p{font-size:13px}.sideNote{font-size:12px}.seq{margin-top:12px}.desc{font-size:15px}}
+@media(max-width:820px){body{padding:0 5vw}main{display:flex;flex-direction:column;gap:26px}section,aside{width:100%}.screen{order:0}aside{order:1}.studio{order:2;display:block;padding-top:20px;margin:0 0 30px}.studio>div+div{margin-top:16px}.studio .tag{display:none}.heading{margin:22px 0 17px}.heading p{width:100%}.item{padding:12px 0;gap:17px}.item img{width:104px}.item b{font-size:18px}.item small{font-size:13px}.stage[data-shape="tall"]{aspect-ratio:4/5;max-height:66svh}.stage[data-shape="square"]{aspect-ratio:1/1;max-height:66svh}.under{padding-top:15px}.studio h3{font-size:23px}#prompt{font-size:16px}header{padding:16px 0}header small{display:none}.mast svg{width:31px}.toplinks{gap:13px}.toplinks a{font-size:13px}.seq{gap:6px}.seq button{padding:5px 8px}h1 em{font-size:20px}.time{font-size:13px}footer{gap:7px}}
+@media(max-width:490px){.toplinks a:first-child{display:none}header strong{font-size:27px}.item{gap:11px}.item img{width:28%}.item b{font-size:17px}.item .info{min-width:0}.item .time{font-size:11px}.item[aria-pressed=true]:before{left:-7px}h1 em{font-size:18px;padding-left:10px}}
+@media(max-width:360px){.item{gap:8px}.item b{font-size:15px}.item small{font-size:11px}.item img{width:26%}.under{gap:8px}.under .action a{font-size:13px}.under h2{font-size:23px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="mast"><svg width="36" height="32" viewBox="0 0 36 32" fill="none" aria-hidden="true"><path d="M2 4h25v24H2z" stroke="currentColor" stroke-width="3"/><path d="M10 11h8v10h-8" stroke="#b34021" stroke-width="4"/><path d="m28 11 7-5v20l-7-5" fill="currentColor"/></svg><strong>CineJot</strong><small>影像志 PRO</small></div>
+<div class="toplinks"><a href="30s.mp4" download>保存合辑 ↓</a><a href="README.md">工程使用说明 ↗</a></div>
+</header>
+<div class="heading"><h1>五种拍法<em>Vol. 02</em></h1><p>创作试映室　/　五支短片，三种画幅</p></div>
+<main>
+<section class="screen" aria-label="影片">
+<div class="stage">
+<video controls playsinline preload="none" id="film" src="30s.mp4" poster="stills/reel.jpg" aria-label="30 秒合辑" aria-describedby="desc"></video>
+<button id="start" class="start" hidden aria-label="播放当前影片"><span class="disc"><svg width="38%" viewBox="0 0 30 34" aria-hidden="true"><path d="M3 2 28 17 3 32Z" fill="#fff"/></svg></span><span class="mono" id="spec">30 秒合辑</span></button>
+</div>
+<p id="err" role="status"></p>
+<div class="under"><h2 id="filmTitle" aria-live="polite">30 秒合辑</h2><div class="action"><a href="30s.mp4" id="videoLink" download>保存 MP4 ↓</a></div></div>
+<p id="desc" class="desc">从微缩海湾到红土球场，沿着五个镜头看完本期选片。</p>
+<div id="sequence" class="seq" role="group" aria-label="跳到片中时间点"></div>
+</section>
+<aside aria-label="选片">
+<div class="line"><h3>单片点映</h3><button id="all" aria-pressed="true">播放合辑</button></div>
+<div id="list"></div>
+<noscript><a href="01-bay/v01/final.mp4">海湾七号站</a> · <a href="02-flight/v01/final.mp4">接住一颗星</a> · <a href="03-note/v01/final.mp4">野签</a> · <a href="04-pulse/v01/final.mp4">相位花园</a> · <a href="05-court/v01/final.mp4">边线以内</a></noscript>
+<p class="sideNote">点选单片即可播放完整版本，查看分段时间和改编提示词。全部配乐与音效由程序合成，无对白。</p>
+</aside>
+<section class="studio">
+<div><div class="mono tag">CINEJOT  /  WORKSHOP</div><h3 id="work">用自己的题材再拍一版</h3>
+<div class="action"><button id="copy" class="copy">复制提示词 <span aria-hidden="true">⧉</span></button><span id="notice" role="status"></span></div></div>
+<div><p id="prompt"></p><p class="hint" id="hint"></p><div id="assets" class="assets"></div></div>
+</section>
+</main>
+<footer><span>CineJot　·　影像志 PRO　/　案例集 02</span><a href="qa/REPORT.md">查看检查记录 ↗</a></footer>
+<script>
+'use strict';
+const films=[
+{title:'30 秒合辑',id:'reel',sec:30,shape:'wide',spec:'16:9',desc:'从海边的小站到红土球场。选择时间点跳到片段，也可以点开单片，听完每一段声音。',
+marks:[[0,'海湾'],[5,'星星'],[11.5,'花笺'],[18,'粒子'],[23,'网球']],
+prompt:'以“风”为共同线索，编排一支 30 秒的五段合辑。用微缩海港的风向旗开场，接一只追纸片的小鸟、一个天气应用的换城手势、一段风铃音乐驱动的粒子动画，最后以帆船过线的模拟回放收尾。保留竖屏界面的原比例与各段的声音，给每一段写明入点、出点和转场理由。交付合辑和五个可单独修改的工程。',hint:'这里的改编提示词用于开启新创作。复现眼前的片子，请使用下方的工程代码与说明。',assets:[['合辑剪辑脚本','code/reel.py'],['五段配乐源码','code/scores.py'],['复用指南','README.md']]},
+{id:'01-bay',title:'海湾七号站',sec:10,kind:'三维微缩场景',shape:'wide',spec:'16:9',desc:'海风吹过栈桥，橘白列车从左侧驶入。镜头贴近车窗，车轮声随列车移向右侧，最后从空中看它离开。',
+marks:[[0,'海湾全景'],[3.5,'横移跟车'],[6.75,'拉高远送']],
+prompt:'把海湾车站换成雪夜山口的缆车站，做一条 10 秒三维短片。用三个镜头交代缆索的位置、车厢经过站房的距离和山谷的纵深。用暖色窗光对照蓝灰雪地，保留能判断比例的人物或路灯。铃声先于车厢入画，滑轮声随位置移动。交付可编辑的 Blender 场景、镜头表和带声音的横屏成片。',hint:'片中车站为虚构场景。打开 Bay07.blend 可直接查看摄影机、灯光和动画时间线。',assets:[['三维场景','01-bay/Bay07.blend'],['建模脚本','code/bay.py']]},
+{id:'02-flight',title:'接住一颗星',sec:12,kind:'绘本角色动画',shape:'wide',spec:'16:9',desc:'流星落在小猫爪心。它先用目光跟随星星，再蓄力把星星送回天空。窗灯一盏盏亮起，铃声逐渐远去。',
+marks:[[0,'发现'],[1.82,'下落'],[3.66,'接住'],[6.75,'蓄力'],[8.85,'点亮']],
+prompt:'用 12 秒无对白绘本动画讲一只小水獭把迷路的月光送回河面的故事。固定角色轮廓和配色，用眼神、身体重心、手掌和尾巴先后传递动作。月光落下时手臂略沉，放回水面后用三道涟漪交代结尾。把关键姿态、路径和铃声时间写成可修改参数，输出横屏成片。',hint:'角色各部分、轨迹和村庄都用代码绘制。试着改动抛起的高度，再看小猫的视线是否跟上。',assets:[['角色与动作','code/flight.py']]},
+{id:'03-note',title:'野签',sec:9,kind:'竖屏界面动效',shape:'tall',spec:'9:16',desc:'打开虞美人花笺，点亮收藏，再去花笺集找它。插画在卡片与详情之间连续缩放，每次点按都配有声音反馈。',
+marks:[[0,'今日'],[1.52,'展开'],[3.92,'收藏'],[5.64,'返回'],[6.18,'花笺集']],
+prompt:'给一款虚构的城市散步应用做 9 秒竖屏演示。点开一座桥的卡片，查看手绘地图，收藏后回到路线夹，看到新地点排在首位。让同一座桥在两页之间连续移动，明确点按、状态变化和确认音的先后关系。中文标题避开边缘和手势区，输出 9:16 视频和可复用的转场代码。',hint:'这是设计原型的动画演示，未连接实际应用。可以替换插画、卡片标题与收藏后的状态。',assets:[['卡片和交互','code/note.py']]},
+{id:'04-pulse',title:'相位花园',sec:12,kind:'音乐可视化',shape:'square',spec:'1:1',desc:'鼓点推动粒子环扩张，旋律让曲面翻折，高频亮点散向外缘。第三段里，粒子展开成花。',
+marks:[[0,'环形'],[4,'扭转'],[8,'绽放']],
+prompt:'用我提供的 12 秒音乐做方形可视化。提取低、中、高频能量，让低频推开一圈沙粒，中频将它们卷成波峰，高频点亮浪尖。保留三个乐段之间的形态延续，让静音处自然收束。输出视频、频段数据与逐帧控制值，再用一段节奏不同的音乐验证驱动关系。',hint:'声音控制局部运动，4 秒和 8 秒附近的形态变化由编排决定。支持替换至少 12 秒的 WAV。',assets:[['粒子源码','code/pulse.py'],['频段表','04-pulse/bands.csv'],['逐帧参数','04-pulse/levels.csv']]},
+{id:'05-court',title:'边线以内',sec:10,kind:'体育模拟回放',shape:'wide',spec:'16:9',desc:'球飞越网，第一次触地后画面定格。俯视慢放重看落点，标尺显示模拟球心距单打边线外沿 18 厘米。',
+marks:[[0,'全场'],[.85,'击球'],[2.85,'落点'],[4.35,'慢放'],[7.1,'量距']],
+prompt:'为羽毛球解说制作一段 10 秒落点示意。先用全场视角交代来回方向，再用俯视慢放突出最后一次落地，标清球场坐标、时间和距离参照。缺少真实比赛画面或标定数据时使用模拟轨迹并在片中注明。保留逐帧坐标和重放变速计算，输出横屏视频和轨迹表。',hint:'距离是手工设定的模拟参数。这个示例不包含实拍追踪或真实裁判判定。',assets:[['球场与投影','code/court.py'],['轨迹数据','05-court/trajectory.csv']]}
+];
+const $=id=>document.getElementById(id),film=$('film'),start=$('start'),all=$('all'),seq=$('sequence');
+let current=0,pending=null;
+const pad=n=>('0'+n).slice(-2);
+function play(){
+ const req=film.play();
+ if(req)req.catch(e=>{if(e.name==='AbortError')return;film.controls=true;start.hidden=true;$('err').textContent='请使用播放器控件，或保存 MP4 后打开。'});
+}
+function refresh(){
+ const f=films[current],t=film.currentTime||0;
+ Array.from(seq.children).forEach((b,j)=>b.setAttribute('aria-current',String(f.marks[j][0]<=t&&(!f.marks[j+1]||f.marks[j+1][0]>t))));
+}
+function seek(t){
+ if(film.readyState)film.currentTime=t;
+ else pending=t;
+ play()
+}
+function jump(i,autoplay){
+ const f=films[i],src=i?f.id+'/v01/final.mp4':'30s.mp4';
+ pending=null;current=i;film.pause();film.controls=false;
+ $('err').textContent='';$('notice').textContent='';start.hidden=false;
+ film.parentNode.dataset.shape=f.shape;film.poster='stills/'+f.id+'.jpg';film.src=src;film.setAttribute('aria-label',f.title);
+ $('videoLink').href=src;$('videoLink').download='CineJot-'+f.id+'.mp4';
+ $('filmTitle').textContent=f.title;$('desc').textContent=f.desc;$('spec').textContent=(i?f.kind:'五片合辑')+'   /   '+f.spec+'   /   '+f.sec+' s';
+ all.setAttribute('aria-pressed',String(!i));
+ Array.from($('list').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j+1===i)));
+ seq.textContent='';
+ for(const [at,label] of f.marks){
+   const b=document.createElement('button'),s=document.createElement('span');
+   s.className='num';s.textContent='00:'+pad(Math.floor(at))+(String(at).includes('.')?'.'+String(at).split('.')[1]:'');b.append(s,document.createTextNode(label));b.onclick=()=>seek(at);seq.appendChild(b);
+ }
+ $('work').textContent=i?'换个题材试试':'用自己的题材再拍一版';
+ $('prompt').textContent=f.prompt;$('hint').textContent=f.hint;$('assets').textContent='';
+ let links=f.assets.slice();
+ if(i)links=links.concat([['工程配置',f.id+'/project.json'],['分镜表',f.id+'/storyboard.csv'],['声音事件',f.id+'/cues.csv'],['原声',f.id+'/score.wav'],['分析记录','qa/'+f.id+'.json']]);
+ for(const [txt,url] of links){const a=document.createElement('a');a.textContent=txt+' ↗';a.href=url;if(!url.endsWith('.md'))a.download='';$('assets').appendChild(a)}
+ refresh();
+ if(autoplay){
+   if(window.innerWidth<=820&&document.querySelector('.stage').getBoundingClientRect().top<0)film.parentNode.scrollIntoView({block:'center'});
+   play()
+ }
+}
+films.slice(1).forEach((f,j)=>{
+ const b=document.createElement('button');b.className='item';
+ b.innerHTML='<span class="num">'+pad(j+1)+'</span><img src="stills/'+f.id+'.jpg" alt=""><span class="info"><b>'+f.title+'</b><small>'+f.kind+'</small></span><span class="time">0:'+pad(f.sec)+'</span>';
+ b.onclick=()=>jump(j+1,true);$('list').appendChild(b);
+});
+start.onclick=play;all.onclick=()=>jump(0,true);
+film.addEventListener('play',()=>{film.controls=true;start.hidden=true;$('err').textContent=''});
+film.addEventListener('loadedmetadata',()=>{if(pending!==null){film.currentTime=pending;pending=null}});
+film.addEventListener('timeupdate',refresh);
+film.addEventListener('error',()=>{$('err').textContent='未能播放。请完整解压文件夹，或直接打开相应的 MP4。';film.controls=true;start.hidden=true});
+$('copy').onclick=async()=>{
+ const range=document.createRange(),s=window.getSelection();range.selectNodeContents($('prompt'));
+ try{await navigator.clipboard.writeText($('prompt').textContent);$('notice').textContent='已复制'}
+ catch(e){s.removeAllRanges();s.addRange(range);let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+ if(ok)s.removeAllRanges();$('notice').textContent=ok?'已复制':'已选中文字，请手动复制'}
+};
+jump(0,false);
+</script>
+</body>
+</html>

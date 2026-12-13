@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "野签",
+  "version": "v01",
+  "style": "folio",
+  "fps": 30,
+  "size": [
+    720,
+    1280
+  ],
+  "assets": {
+    "visual": "picture.mp4",
+    "sound": "score.wav"
+  },
+  "music": "sound",
+  "music_gain": 0.83,
+  "shots": [
+    {
+      "id": "S01",
+      "video": "visual",
+      "frames": 46,
+      "in": 0.0,
+      "note": "浏览花笺"
+    },
+    {
+      "id": "S02",
+      "video": "visual",
+      "frames": 72,
+      "in": 1.5333333333333334,
+      "note": "打开花笺，插图连续放大"
+    },
+    {
+      "id": "S03",
+      "video": "visual",
+      "frames": 51,
+      "in": 3.933333333333333,
+      "note": "收藏并反馈"
+    },
+    {
+      "id": "S04",
+      "video": "visual",
+      "frames": 24,
+      "in": 5.633333333333334,
+      "note": "回到列表，切换收藏"
+    },
+    {
+      "id": "S05",
+      "video": "visual",
+      "frames": 77,
+      "in": 6.433333333333334,
+      "note": "新花笺进入收藏夹"
+    }
+  ]
+}

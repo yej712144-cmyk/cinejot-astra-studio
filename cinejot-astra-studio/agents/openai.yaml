@@ -1,0 +1,4 @@
+interface:
+  display_name: "CineJot Astra Studio · 影像志PRO"
+  short_description: "从拉片、动效库、实拍追踪到动画、音画设计与剪辑审片的六种创作流程"
+  default_prompt: "用 $cinejot-astra-studio 把我的参考片拆成可执行的制作方案，按时间码区分观察、推断和可复用的方法。"

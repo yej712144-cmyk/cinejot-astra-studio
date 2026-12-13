@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "name": "接住一颗星",
+  "version": "v01",
+  "style": "atelier",
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "assets": {
+    "visual": "picture.mp4",
+    "sound": "score.wav"
+  },
+  "music": "sound",
+  "music_gain": 0.83,
+  "shots": [
+    {
+      "id": "S01",
+      "video": "visual",
+      "frames": 44,
+      "in": 0.0,
+      "note": "屋顶的小猫发现流星"
+    },
+    {
+      "id": "S02",
+      "video": "visual",
+      "frames": 44,
+      "in": 1.8333333333333333,
+      "note": "沿弧线落到掌心"
+    },
+    {
+      "id": "S03",
+      "video": "visual",
+      "frames": 78,
+      "in": 3.6666666666666665,
+      "note": "特写，眼睛跟着星星移动"
+    },
+    {
+      "id": "S04",
+      "video": "visual",
+      "frames": 47,
+      "in": 6.916666666666667,
+      "note": "蓄力再送它回到天空"
+    },
+    {
+      "id": "S05",
+      "video": "visual",
+      "frames": 75,
+      "in": 8.875,
+      "note": "光在村庄里亮起来"
+    }
+  ]
+}
