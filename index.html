@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>CineJot · 影像志 PRO 创作体验</title>
+  <link rel="stylesheet" href="start/studio.css">
+  <script defer src="cinejot-astra-studio/assets/motion-library/kinetic.js"></script>
+  <script defer src="start/studio.js"></script>
+</head>
+<body>
+  <header id="top">
+    <a class="brand" href="#top" aria-label="CineJot 首页">
+      <svg width="44" height="40" viewBox="0 0 40 36" aria-hidden="true"><circle cx="20" cy="14" r="13" fill="#eb6b45"/><path d="M1 21 Q10 16 20 21 T39 21 M1 26 Q10 21 20 26 T39 26 M1 31 Q10 26 20 31 T39 31" stroke="#163f42" stroke-width="3" fill="none"/></svg>
+      CineJot <span>影像志 PRO</span>
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#edit">做片头</a><a href="#install">安装 Skill</a>
+      <a class="entry" href="cinejot-astra-studio/assets/motion-library/index.html">动效工作台 ↗</a>
+    </nav>
+  </header>
+  <noscript>请完整解压体验包，在启用了 JavaScript 的浏览器中打开 index.html。也可以单独播放下方视频。</noscript>
+  <main>
+    <section id="watch" aria-labelledby="title">
+      <div class="chapter"><h1 id="title">五支短片，三十秒</h1><span>01 / 03　放映</span></div>
+      <div class="columns cinema">
+        <div class="stage">
+          <video id="film" controls playsinline preload="metadata" poster="CineJot-Examples-Vol02/stills/reel.jpg" aria-label="CineJot 30 秒合辑" aria-describedby="sound">
+            <source src="CineJot-Examples-Vol02/30s.mp4" type="video/mp4">
+          </video>
+          <button class="play" id="play" aria-label="播放 30 秒合辑" hidden>
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 7 34 20 13 33Z" fill="currentColor"/></svg>
+          </button>
+        </div>
+        <aside aria-label="按时间点跳转播放">
+          <div class="kicker"><strong>从这里开始看</strong><span class="mono">00:00 — 00:30</span></div>
+          <div id="scenes"></div>
+          <p id="sound">合辑含配乐和音效，无对白。车站与角色为虚构设定，网球落点采用模拟数据。</p>
+        </aside>
+      </div>
+      <p id="mediaStatus" role="status"></p>
+    </section>
+    <section id="edit" aria-labelledby="editTitle">
+      <div class="chapter"><h2 id="editTitle">给短片做一个片头</h2><span>02 / 03　动手试</span></div>
+      <div class="columns lab">
+        <div>
+          <div class="stage canvas"><canvas id="canvas" width="1280" height="720" aria-label="片头预览"></canvas></div>
+          <div class="transport">
+            <button type="button" id="replay">播放</button>
+            <input type="range" id="scrub" aria-label="片头时间，单位为秒" min="0" max="3" value="2.2" step=".01">
+            <output class="mono" id="elapsed" for="scrub">2.20 / 3 s</output>
+          </div>
+        </div>
+        <div class="controls">
+          <fieldset><legend>选择风格</legend><div id="presets" class="segments">
+            <button data-scene="type" aria-pressed="true">潮汐</button>
+            <button data-scene="folio" aria-pressed="false">杂志</button>
+            <button data-scene="horizon" aria-pressed="false">远山</button>
+          </div></fieldset>
+          <label for="headline">片名</label>
+          <input id="headline" type="text" value="海湾七号站" maxlength="24" placeholder="写下你的片名" autocomplete="off">
+          <label for="byline">副标题</label>
+          <input id="byline" type="text" value="B A Y　 0 7" maxlength="42" placeholder="可不填" autocomplete="off">
+          <div class="save"><button class="primary" id="json">保存参数 JSON</button><button id="png">保存当前帧</button></div>
+          <p class="note">在<a href="cinejot-astra-studio/assets/motion-library/index.html" target="_blank" rel="noopener">完整工作台 ↗</a>选择「导入参数」，即可继续调色、换画幅或录制预览。</p>
+          <p id="editStatus" role="status"></p>
+        </div>
+      </div>
+    </section>
+    <section id="install" aria-labelledby="useTitle">
+      <div class="chapter"><h2 id="useTitle">交给 Codex 继续做</h2><span>03 / 03　安装与使用</span></div>
+      <div class="columns closing">
+        <div>
+          <h3>把整个技能目录放进项目</h3>
+          <p>复制与本页同级的 <code>cinejot-astra-studio</code> 文件夹，放到目标项目的 <code>.agents/skills/</code> 下。若已有同名技能，先把旧版备份到搜索目录之外。</p>
+          <p>确认入口文件位于</p>
+          <code class="path">.agents/skills/cinejot-astra-studio/SKILL.md</code>
+          <p>在 Codex 中打开目标项目。若找不到技能，检查目录层级后重启客户端。</p>
+        </div>
+        <div class="prompt">
+          <label for="task">复制一条创作请求</label>
+          <select id="task">
+            <option>三镜分镜 · 无需素材</option>
+            <option>动效导出 · 附上刚保存的 JSON</option>
+            <option>参考片拆解 · 附上视频</option>
+            <option>运动追踪 · 附上视频并指出目标</option>
+            <option>音乐可视化 · 附上音乐</option>
+            <option>成片复查 · 附上视频</option>
+          </select>
+          <p id="request" aria-live="polite"></p>
+          <div class="feedback"><button type="button" class="primary" id="copy">复制提示词</button><span id="copied" role="status"></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><span>影像志 PRO　·　CineJot Astra Studio</span><a href="https://github.com/yej712144-cmyk/cinejot-astra-studio" target="_blank" rel="noopener noreferrer">去 GitHub 看完整工程 ↗</a></footer>
+</body>
+</html>
